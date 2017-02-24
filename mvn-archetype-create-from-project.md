@@ -15,8 +15,8 @@ archetype.properties
 4. check 
 target/generated-sources/archetype
 target/generated-sources/archetype/src/main/resources/archetype-resources
-5. mvn install
-6. mvn deploy 发布到线上
+5. target/generated-sources/archetype 目录下执行 mvn install
+6. target/generated-sources/archetype 目录下执行 mvn deploy 发布到线上
 
 
 create from archetype：
